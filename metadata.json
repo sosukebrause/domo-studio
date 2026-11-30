@@ -1,0 +1,6 @@
+{
+  "name": "Domo Communications",
+  "description": "Bespoke slow travel across Japan's cultural heartlands and global storytelling for Japanese artisans, with offices in Tokyo and Los Angeles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
