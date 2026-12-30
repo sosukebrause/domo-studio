@@ -1,4 +1,4 @@
-import { ArrowRight, Compass, Globe, Sparkles } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { EditorialImage } from '../components/EditorialImage';
 import { JapanExpertiseMap } from '../components/JapanExpertiseMap';
 import { BLOG_POSTS } from '../data/blogPosts';
@@ -71,8 +71,8 @@ export function HomePage({
 
       {/* Distinction Strip: Separating Home (Travel Invitation) from About (Artisan Mission) */}
       <section className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 md:py-20 border-b border-[#E4DED3]">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div className="lg:col-span-5">
+        <div className="space-y-10">
+          <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-widest uppercase text-[#5E5A52]">
               The Domo Way of Traveling
             </p>
@@ -81,36 +81,77 @@ export function HomePage({
             </h2>
           </div>
 
-          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8">
-            <div className="space-y-2">
-              <Compass className="w-5 h-5 text-[#1D3557]" strokeWidth={1.6} />
-              <h3 className="font-serif text-xl font-medium text-[#1A1917]">
-                Bespoke Slow Travel
-              </h3>
-              <p className="text-sm text-[#5E5A52] leading-relaxed">
-                Fewer hotel changes and deeper regional stays—leaving space for quiet walks,
-                unhurried baths, and unplanned discoveries.
-              </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="relative overflow-hidden bg-white border border-[#DED8CC] rounded-xl p-6 sm:p-7">
+              <img
+                src="/assets/wagara-karakusa.png"
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover opacity-[0.09] pointer-events-none select-none"
+              />
+              <div className="relative z-10 space-y-2.5">
+                <img
+                  src="/assets/kamon-aoi.png"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-10 h-10 object-contain mb-3"
+                />
+                <h3 className="font-serif text-xl font-medium text-[#1A1917]">
+                  Bespoke Slow Travel
+                </h3>
+                <p className="text-sm text-[#4A463F] leading-relaxed">
+                  Fewer hotel changes and deeper regional stays—leaving space for quiet walks,
+                  unhurried baths, and unplanned discoveries.
+                </p>
+              </div>
             </div>
-            <div className="space-y-2">
-              <Sparkles className="w-5 h-5 text-[#1D3557]" strokeWidth={1.6} />
-              <h3 className="font-serif text-xl font-medium text-[#1A1917]">
-                Artisan &amp; Chef Access
-              </h3>
-              <p className="text-sm text-[#5E5A52] leading-relaxed">
-                Doors opened through decades of relationships with family-run iron foundries,
-                dyers, stone-relief scholars, and coastal cooks.
-              </p>
+
+            <div className="relative overflow-hidden bg-white border border-[#DED8CC] rounded-xl p-6 sm:p-7">
+              <img
+                src="/assets/wagara-shippo.png"
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover opacity-[0.09] pointer-events-none select-none"
+              />
+              <div className="relative z-10 space-y-2.5">
+                <img
+                  src="/assets/kamon-fuji.png"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-10 h-10 object-contain mb-3"
+                />
+                <h3 className="font-serif text-xl font-medium text-[#1A1917]">
+                  Artisan &amp; Chef Access
+                </h3>
+                <p className="text-sm text-[#4A463F] leading-relaxed">
+                  Doors opened through decades of relationships with family-run iron foundries,
+                  dyers, stone-relief scholars, and coastal cooks.
+                </p>
+              </div>
             </div>
-            <div className="space-y-2">
-              <Globe className="w-5 h-5 text-[#1D3557]" strokeWidth={1.6} />
-              <h3 className="font-serif text-xl font-medium text-[#1A1917]">
-                Tokyo &amp; Los Angeles
-              </h3>
-              <p className="text-sm text-[#5E5A52] leading-relaxed">
-                Seamless planning in your time zone paired with attentive bilingual support on
-                the ground across Japan.
-              </p>
+
+            <div className="relative overflow-hidden bg-white border border-[#DED8CC] rounded-xl p-6 sm:p-7">
+              <img
+                src="/assets/wagara-kumo.png"
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover opacity-[0.09] pointer-events-none select-none"
+              />
+              <div className="relative z-10 space-y-2.5">
+                <img
+                  src="/assets/kamon-rindo.png"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-10 h-10 object-contain mb-3"
+                />
+                <h3 className="font-serif text-xl font-medium text-[#1A1917]">
+                  Tokyo &amp; Los Angeles
+                </h3>
+                <p className="text-sm text-[#4A463F] leading-relaxed">
+                  Seamless planning in your time zone paired with attentive bilingual support on
+                  the ground across Japan.
+                </p>
+              </div>
             </div>
           </div>
         </div>
